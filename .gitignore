@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# mnist.py가 .gz에서 다시 생성하는 캐시 (55MB)
+dataset/mnist.pkl
+# 원본 저장소 클론: https://github.com/oreilly-japan/deep-learning-from-scratch
+deep-learning-from-scratch/
