@@ -1,4 +1,4 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python.defaultInterpreterPath": "/home/Yw/miniconda3/bin/python"
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.defaultInterpreterPath": "/home/kyw/Documents/pythonDir/.venv/bin/python"
 }

@@ -3,7 +3,9 @@ def numerical_diff(f, x):
     return (f(x+h) - f(x-h)) / (2 * h)
 
 def function_1(x):
-    return 0.01*x**2 + 0.1*x
+    a =  0.01*x**2 + 0.1*x
+    #print(f'{a=}')
+    return a
 
 import numpy as np
 import matplotlib.pylab as plt
